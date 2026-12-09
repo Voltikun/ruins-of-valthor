@@ -1,0 +1,90 @@
+﻿STRIPE METINLERI - kopyala / yapistir
+============================================================
+
+1) ONAY KUTUSU METNI  (24 linkin HEPSINE ayni)
+   Yer: Payment Links -> link -> Edit -> terms of service onay metni
+
+----- KOPYALA (alt satirdan baslar) -----
+I agree to the [Terms of Service](https://store.rovspawner.com/terms.html) and the [Privacy Policy](https://store.rovspawner.com/privacy.html). I expressly request that delivery of the digital content starts immediately after payment, and I understand that I lose my right of withdrawal once delivery has started. I am 18 or older, or I have the consent of my parent or legal guardian.
+----- BITTI -----
+
+Not: Stripe link (markdown) kabul etmezse bunu kullan:
+I agree to the Terms of Service (https://store.rovspawner.com/terms.html) and the Privacy Policy (https://store.rovspawner.com/privacy.html). I expressly request that delivery of the digital content starts immediately after payment, and I understand that I lose my right of withdrawal once delivery has started. I am 18 or older, or I have the consent of my parent or legal guardian.
+
+
+2) URUN ACIKLAMALARI  (Product catalog -> urun -> Edit -> Description)
+   Ust satir = Stripe'taki urun adi. Alt satir = kopyalanacak aciklama.
+
+[1] 750 Gold
+750 Gold for your Ruins of Valthor account, delivered automatically after payment. Spend it in game on Mystery Boxes, dungeon keys, Guild Rush runs, skins and more. Enter your exact in-game name and Discord ID at checkout.
+
+[2] 1600 Gold
+1,600 Gold (1,500 + 100 bonus) for your Ruins of Valthor account, delivered automatically after payment. Enter your exact in-game name and Discord ID at checkout.
+
+[3] 3500 Gold
+3,500 Gold (3,000 + 500 bonus) for your Ruins of Valthor account, delivered automatically after payment. Enter your exact in-game name and Discord ID at checkout.
+
+[4] 9000 Gold
+9,000 Gold (7,500 + 1,500 bonus) for your Ruins of Valthor account, delivered automatically after payment. Enter your exact in-game name and Discord ID at checkout.
+
+[5] 19500 Gold
+19,500 Gold (15,000 + 4,500 bonus) for your Ruins of Valthor account, delivered automatically after payment. Enter your exact in-game name and Discord ID at checkout.
+
+[6] ROV Supporter Tier 1
+Supporter 1 rank for your Ruins of Valthor account: 10% loot boost, chat color, glow, party size 4, 250 Gold and the Discord supporter role. Delivered automatically after payment.
+
+[7] ROV Supporter Tier 2
+Supporter 2 rank for your Ruins of Valthor account: 15% loot boost, chat color, glow, party size 5, 500 Gold and the Discord supporter role. Delivered automatically after payment.
+
+[8] ROV Supporter Tier 3
+Supporter 3 rank for your Ruins of Valthor account: 20% loot boost, chat color, glow, all skins (except custom skins), party size 6, 750 Gold and the Discord supporter role. Delivered automatically after payment.
+
+[9] ROV Supporter Tier 4
+Supporter 4 rank for your Ruins of Valthor account: 25% loot boost, chat color, glow, all skins (except custom skins), party size 7, 1,000 Gold and the Discord supporter role. Delivered automatically after payment.
+
+[10] ROV Supporter Tier 5
+Supporter 5 rank for your Ruins of Valthor account: 30% loot boost, chat color, glow, all skins (except custom skins), party size 8, 1,750 Gold and the Discord supporter role. Delivered automatically after payment.
+
+[11] ROV Supporter Tier 6
+Supporter 6 rank for your Ruins of Valthor account: 40% loot boost, chat color, glow, all skins (except custom skins), party size 10, 2,500 Gold and the Discord supporter role. Delivered automatically after payment.
+
+[12] ROV Supporter Tier 7
+Supporter 7 rank for your Ruins of Valthor account: 60% loot boost, chat color, glow, all skins (except custom skins), party size 12, 3,500 Gold and the Discord supporter role. Delivered automatically after payment.
+
+[13] ROV Ironman Supporter I
+Ironman S1 rank for your Ironman account only: +175% loot bonus, 1,250 Gold, donator perks (chat color, glow, /size) and the [Ironman S1] chat tag. Delivered automatically after payment. Not usable on normal accounts.
+
+[14] ROV Ironman Supporter 2
+Ironman S2 rank for your Ironman account only: +250% loot bonus, 3,125 Gold, donator perks (chat color, glow, /size), all skins (except custom skins) and the [Ironman S2] chat tag. Delivered automatically after payment. Not usable on normal accounts.
+
+[15] ROV Ironman Supporter 3
+Ironman S3 rank for your Ironman account only: +525% loot bonus (total loot boost above +500% counts at 30%, see the store), 5,000 Gold, donator perks (chat color, glow, /size), all skins (except custom skins) and the [Ironman S3] chat tag. Delivered automatically after payment. Not usable on normal accounts.
+
+[16] ROV Ironman Private Chest 1
+5 Ironman Private Chests for your Ironman account. Spawn them inside your own Vault with /ironchest. Contents are random; the exact chances are on store.rovspawner.com/drop-rates.html.
+
+[17] ROV Ironman Private Chest 2
+15 Ironman Private Chests for your Ironman account. Spawn them inside your own Vault with /ironchest. Contents are random; the exact chances are on store.rovspawner.com/drop-rates.html.
+
+[18] ROV Ironman Private Chest 3
+30 Ironman Private Chests for your Ironman account. Spawn them inside your own Vault with /ironchest. Contents are random; the exact chances are on store.rovspawner.com/drop-rates.html.
+
+[19] ROV Public Event Chest
+15 Public Event Chests. Call them in the Nexus with /spawnchest; everyone online can join the fight. Contents are random; the exact chances are on store.rovspawner.com/drop-rates.html.
+
+[20] ROV Public Event Chest 3
+50 Public Event Chests + 3 Public Statues + 1 Special Statue. Call them in the Nexus with /spawnchest; everyone online can join the fight. Contents are random; the exact chances are on store.rovspawner.com/drop-rates.html.
+
+[21] ROV Public Event Chest 2
+100 Public Event Chests + 10 Public Statues + 5 Special Statues. Call them in the Nexus with /spawnchest; everyone online can join the fight. Contents are random; the exact chances are on store.rovspawner.com/drop-rates.html.
+
+[22] ROV Big Cosmetic Pet
+One Big Pet of your choice from our Big Pet collection for your Ruins of Valthor account (not exclusive). Tell us your choice in a Discord ticket after payment.
+
+[23] ROV Custom Order Pet
+An exclusive 32x32 custom pet designed for you. After payment, open a support ticket on our Discord and describe the pet; we create it and add it to your account. The pet belongs to your account only and is not replaced if you trade it away or lose it through your own actions.
+
+Verified Merchant Pass -> degisiklik yok.
+
+DIKKAT: Stripe'ta x100 chest "ROV Public Event Chest 2", x50 chest "ROV Public Event Chest 3" adinda.
+Yapistirmadan once urunun icindeki miktara bak.
