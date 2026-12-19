@@ -58,7 +58,7 @@ Ironman S1 rank for your Ironman account only: +175% loot bonus, 1,250 Gold, don
 Ironman S2 rank for your Ironman account only: +250% loot bonus, 3,125 Gold, donator perks (chat color, glow, /size), all skins (except custom skins) and the [Ironman S2] chat tag. Delivered automatically after payment. Not usable on normal accounts.
 
 [15] ROV Ironman Supporter 3
-Ironman S3 rank for your Ironman account only: +525% loot bonus (total loot boost above +500% counts at 30%, see the store), 5,000 Gold, donator perks (chat color, glow, /size), all skins (except custom skins) and the [Ironman S3] chat tag. Delivered automatically after payment. Not usable on normal accounts.
+Ironman S3 rank for your Ironman account only: +525% loot bonus (never reduced by the +500% loot boost cap; your other boosts still count towards it), 5,000 Gold, donator perks (chat color, glow, /size), all skins (except custom skins) and the [Ironman S3] chat tag. Delivered automatically after payment. Not usable on normal accounts.
 
 [16] ROV Ironman Private Chest 1
 5 Ironman Private Chests for your Ironman account. Spawn them inside your own Vault with /ironchest. Contents are random; the exact chances are on store.rovspawner.com/drop-rates.html.
